@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja" data-title-ja="しずく式｜点滴の滴下数・流量の計算" data-title-en="Shizukushiki | IV drip rate calculator">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var l=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"ja"],p="en";for(var i=0;i<l.length;i++){var c=String(l[i]).toLowerCase();if(c.indexOf("ja")===0){p="ja";break}if(c.indexOf("en")===0){p="en";break}}var d=document.documentElement;d.lang=p;var t=d.getAttribute("data-title-"+p);if(t){document.title=t}})();</script>
+<title>しずく式｜点滴の滴下数・流量の計算</title>
+<meta name="description" content="量・時間・滴数から、滴下数（滴/分）と流量（mL/h）を式と途中の計算つきで出す、点滴の計算の補助アプリ。しずくの点滅・ベッドごとの札。医療機器ではありません。買い切り・広告なし。 / Drops per minute and flow rate with the formula and working shown. A flashing drop, a tag per bed. Not a medical device. One purchase, no ads.">
+<meta property="og:title" content="しずく式｜点滴の滴下数・流量の計算">
+<meta property="og:description" content="量・時間・滴数から、滴下数（滴/分）と流量（mL/h）を式と途中の計算つきで出す、点滴の計算の補助アプリ。しずくの点滅・ベッドごとの札。医療機器ではありません。買い切り・広告なし。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shizukushiki.tsuzukit.com/">
+<meta property="og:image" content="https://shizukushiki.tsuzukit.com/assets/og.jpg">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div data-l="ja" lang="ja">
+<header class="site"><div class="wrap">
+<a class="brand" href="./"><img src="assets/icon.png" alt="" width="32" height="32">しずく式</a>
+<nav class="site"><a href="./">紹介</a><a href="support.html">使い方</a><a href="privacy.html">プライバシー</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div>
+<p class="eyebrow">iPhone・iPad・Android の点滴の計算</p>
+<h1>滴下数と流量を、<br>式と途中の数まで見せて出す。</h1>
+<p class="lead">量・時間・1 mL の滴数（滴/mL）を入れると、滴下数（滴/分）と流量（mL/h）が出ます。出し方の式と途中の計算が必ず並ぶので、自分で検算できます。計算で出た間隔でしずくが光り、ベッドごとの札で残りの時間と終わりの時刻を見張れます。</p>
+<a class="cta" href="#store" id="store">App Store・Google Play で配信予定</a>
+<p class="note">買い切りで全部の機能が使え、アプリ内課金・サブスクリプション・広告はありません。<b>医療機器ではありません。計算の補助です。</b></p>
+</div>
+<img src="assets/hero.jpg" alt="点滴スタンドと荷札、式の書かれたカードのイラスト" width="360">
+</section>
+
+<h2>こんな困りごとのために</h2>
+<div class="grid two">
+<div class="card"><h3>式を毎回思い出して計算する</h3><p>滴下数（滴/分）＝ 量 × 1 mL の滴数 ÷ 時間（分）。量と時間を入れるだけで、式と途中の数を並べて答えを出します。</p></div>
+<div class="card"><h3>時間と分を別々に入れたい</h3><p>時間と分は別の欄です。「流量から」「滴下数から」も選べて、足りない値を式で出します。</p></div>
+<div class="card"><h3>数えるのがたいへん</h3><p>1滴の間隔（60 ÷ 滴下数 秒）と10秒あたりの滴数を出し、その間隔でしずくが光ります。点滴筒の滴と見くらべられます。</p></div>
+<div class="card"><h3>ベッドが何台もある</h3><p>札を1つずつつくると、計算の上での残りの時間と終わりの時刻が並びます。終わりの時刻に通知もできます。</p></div>
+</div>
+
+<h2>できること</h2>
+<table>
+<tr><th>計算</th><td>滴下数（滴/分）・流量（mL/h）・所要時間・10秒あたりの滴数・1滴の間隔。時間から／流量から／滴下数から を選べます</td></tr>
+<tr><th>式と途中の計算</th><td>どの結果にも、式と数を入れた計算を並べます（四則演算だけ）</td></tr>
+<tr><th>札</th><td>ベッドごとの札・滴下のはじめと終わり・計算の上での残りと終わりの時刻・通知（端末の中だけ）</td></tr>
+<tr><th>画面</th><td>iPhone・iPad・iPhone Duo（広い画面は左に札・右に計算）</td></tr>
+<tr><th>データ</th><td>この端末の中だけ・アカウントなし・解析と広告なし</td></tr>
+</table>
+<h2>入れていないもの</h2>
+<p>薬の名前・薬の量の決定やおすすめ・患者さんの体重や用量の換算・病気の判定は、入れていません。計算の補助に徹します。</p>
+<h2>式の出どころ</h2>
+<p>看護の基礎教育で学ぶ、輸液の滴下数の一般式です。四則演算だけで、検算に特別な道具はいりません。1 mL の滴数は、輸液セットの包装に書いてある数を選びます。</p>
+<p class="note"><b>医療機器ではありません。</b>計算の補助です。患者さんへの指示は、施設の手順と医師の指示に従い、数値は必ずご自身で確かめてください。</p>
+<p class="note"><a href="support.html">使い方</a>・<a href="privacy.html">プライバシーポリシー</a>・<a href="terms.html">利用規約</a>もご覧ください。</p>
+</main>
+<footer class="site"><div class="wrap">
+<p><a href="./">紹介</a><a href="support.html">使い方とお問い合わせ</a><a href="terms.html">利用規約</a><a href="privacy.html">プライバシーポリシー</a></p>
+<p>しずく式は、個人開発者の續橋涼（TsuzuKit）が作っているアプリです。</p>
+<p>© 2026 TsuzuKit</p>
+</div></footer>
+</div>
+<div data-l="en" lang="en">
+<header class="site"><div class="wrap">
+<a class="brand" href="./"><img src="assets/icon.png" alt="" width="32" height="32">Shizukushiki</a>
+<nav class="site"><a href="./">About</a><a href="support.html">Help</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div>
+<p class="eyebrow">An IV drip rate calculator for iPhone, iPad and Android</p>
+<h1>Drops per minute and flow rate,<br>with the formula and every step shown.</h1>
+<p class="lead">Enter the volume, the time and the drop factor (drops/mL) and get drops per minute and mL/h. The formula and the working are always on screen, so you can check it yourself. A drop flashes at the calculated interval, and a tag per bed tracks the time left and the finish time.</p>
+<a class="cta" href="#store" id="store">Coming to the App Store and Google Play</a>
+<p class="note">One purchase unlocks everything. No in-app purchases, subscriptions or ads. <b>Not a medical device. A calculation aid.</b></p>
+</div>
+<img src="assets/hero.jpg" alt="Illustration of an IV stand, tags and a card with a formula" width="360">
+</section>
+
+<h2>Made for these moments</h2>
+<div class="grid two">
+<div class="card"><h3>Recalling the formula every time</h3><p>Drops/min = volume × drop factor ÷ time (min). Enter the volume and time; the formula and each step are laid out with the answer.</p></div>
+<div class="card"><h3>Hours and minutes separately</h3><p>Hours and minutes are separate fields. You can also start from the flow rate or from drops per minute; the missing values come from the formulas.</p></div>
+<div class="card"><h3>Counting drops is tiring</h3><p>It gives the gap between drops (60 ÷ drops/min seconds) and drops per 10 seconds, and a drop flashes at that interval so you can compare it with the drip chamber.</p></div>
+<div class="card"><h3>Several beds</h3><p>Make one tag per bed to see the calculated time left and finish time. A notification at the finish time is optional.</p></div>
+</div>
+
+<h2>What it does</h2>
+<table>
+<tr><th>Calculation</th><td>Drops/min, flow rate (mL/h), duration, drops per 10 seconds, gap between drops. Start from time, flow rate or drops/min</td></tr>
+<tr><th>Formula and working</th><td>Every result shows the formula and the calculation with your numbers (arithmetic only)</td></tr>
+<tr><th>Tags</th><td>A tag per bed, start and finish, calculated time left and finish time, notification (on your device only)</td></tr>
+<tr><th>Screens</th><td>iPhone, iPad, iPhone Duo (wide screens: tags on the left, calculation on the right)</td></tr>
+<tr><th>Data</th><td>Stays on your device. No account, analytics or ads</td></tr>
+</table>
+<h2>What it leaves out</h2>
+<p>No drug names, no dose decisions or recommendations, no weight-based dosing, no diagnosis. It is a calculation aid only.</p>
+<h2>Where the formula comes from</h2>
+<p>It is the general infusion drip-rate formula taught in basic nursing education. Only arithmetic, so no special tool is needed to check it. Choose the drops per mL printed on the infusion set package.</p>
+<p class="note"><b>Not a medical device.</b> A calculation aid. Follow your facility's procedures and the physician's orders for any instruction to a patient, and always verify the numbers yourself.</p>
+<p class="note">See also <a href="support.html">Help</a>, <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Use</a>.</p>
+</main>
+<footer class="site"><div class="wrap">
+<p><a href="./">About</a><a href="support.html">Help & Contact</a><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Policy</a></p>
+<p>Shizukushiki is made by Ryo Tsuzukihashi, an independent developer (TsuzuKit).</p>
+<p>© 2026 TsuzuKit</p>
+</div></footer>
+</div>
+</body>
+</html>
